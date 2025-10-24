@@ -38,14 +38,17 @@ public class FrmCekNomor extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        panelutama.setBackground(new java.awt.Color(51, 51, 0));
+        panelutama.setBackground(new java.awt.Color(227, 242, 253));
 
-        lblJudul.setFont(new java.awt.Font("Segoe UI Variable", 1, 14)); // NOI18N
-        lblJudul.setForeground(new java.awt.Color(0, 0, 0));
+        lblJudul.setFont(new java.awt.Font("Segoe UI Variable", 1, 16)); // NOI18N
+        lblJudul.setForeground(new java.awt.Color(21, 101, 192));
         lblJudul.setText("APLIKASI CEK NOMOR GENAP/GANJIL&PRIMA");
 
         lblHasil.setBackground(new java.awt.Color(0, 0, 0));
 
+        txtAngka.setHorizontalAlignment(javax.swing.JTextField.CENTER);
+        txtAngka.setToolTipText("Masukkan angka di sini");
+        txtAngka.setOpaque(true);
         txtAngka.addFocusListener(new java.awt.event.FocusAdapter() {
             public void focusGained(java.awt.event.FocusEvent evt) {
                 txtAngkaFocusGained(evt);
@@ -62,7 +65,8 @@ public class FrmCekNomor extends javax.swing.JFrame {
             }
         });
 
-        btnCek.setBackground(new java.awt.Color(51, 51, 51));
+        btnCek.setBackground(new java.awt.Color(76, 175, 80));
+        btnCek.setForeground(new java.awt.Color(255, 255, 255));
         btnCek.setText("Cek");
         btnCek.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -70,7 +74,8 @@ public class FrmCekNomor extends javax.swing.JFrame {
             }
         });
 
-        btnReset.setBackground(new java.awt.Color(51, 51, 51));
+        btnReset.setBackground(new java.awt.Color(244, 67, 54));
+        btnReset.setForeground(new java.awt.Color(255, 255, 255));
         btnReset.setText("Reset");
         btnReset.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -78,8 +83,8 @@ public class FrmCekNomor extends javax.swing.JFrame {
             }
         });
 
-        jLabel1.setFont(new java.awt.Font("Times New Roman", 0, 12)); // NOI18N
-        jLabel1.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel1.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
+        jLabel1.setForeground(new java.awt.Color(55, 71, 79));
         jLabel1.setText("Masukan Sebuah Angka");
 
         javax.swing.GroupLayout panelutamaLayout = new javax.swing.GroupLayout(panelutama);
@@ -87,21 +92,21 @@ public class FrmCekNomor extends javax.swing.JFrame {
         panelutamaLayout.setHorizontalGroup(
             panelutamaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, panelutamaLayout.createSequentialGroup()
-                .addContainerGap(55, Short.MAX_VALUE)
+                .addContainerGap(18, Short.MAX_VALUE)
                 .addComponent(lblJudul)
-                .addGap(37, 37, 37))
+                .addGap(18, 18, 18))
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, panelutamaLayout.createSequentialGroup()
-                .addGap(62, 62, 62)
+                .addGap(61, 61, 61)
                 .addGroup(panelutamaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
                     .addComponent(lblHasil, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addGroup(panelutamaLayout.createSequentialGroup()
                         .addGroup(panelutamaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addComponent(jLabel1)
-                            .addComponent(btnCek, javax.swing.GroupLayout.PREFERRED_SIZE, 89, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addComponent(btnCek, javax.swing.GroupLayout.PREFERRED_SIZE, 100, javax.swing.GroupLayout.PREFERRED_SIZE))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                         .addGroup(panelutamaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                             .addComponent(txtAngka)
-                            .addComponent(btnReset, javax.swing.GroupLayout.DEFAULT_SIZE, 90, Short.MAX_VALUE))))
+                            .addComponent(btnReset, javax.swing.GroupLayout.DEFAULT_SIZE, 100, Short.MAX_VALUE))))
                 .addGap(61, 61, 61))
         );
         panelutamaLayout.setVerticalGroup(
@@ -109,17 +114,17 @@ public class FrmCekNomor extends javax.swing.JFrame {
             .addGroup(panelutamaLayout.createSequentialGroup()
                 .addContainerGap()
                 .addComponent(lblJudul)
-                .addGap(49, 49, 49)
+                .addGap(18, 18, 18)
                 .addGroup(panelutamaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jLabel1)
                     .addComponent(txtAngka, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 50, Short.MAX_VALUE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 24, Short.MAX_VALUE)
                 .addGroup(panelutamaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(btnReset)
-                    .addComponent(btnCek))
+                    .addComponent(btnReset, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnCek, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(27, 27, 27)
                 .addComponent(lblHasil, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(42, 42, 42))
+                .addGap(45, 45, 45))
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
@@ -146,9 +151,11 @@ public class FrmCekNomor extends javax.swing.JFrame {
 
         try {
             int angka = Integer.parseInt(input);
+            
 
             // Cek Genap atau Ganjil
             String hasil = angka % 2 == 0 ? "Genap" : "Ganjil";
+            
 
             // Cek Bilangan Prima
             boolean prima = true;
@@ -166,8 +173,10 @@ public class FrmCekNomor extends javax.swing.JFrame {
             String msg = "Angka " + angka + " adalah " + hasil;
             if (prima) {
                 msg += " dan juga bilangan prima.";
+                
             } else {
                 msg += " dan bukan bilangan prima.";
+                
             }
 
             lblHasil.setText(msg);
